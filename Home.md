@@ -14,11 +14,11 @@ Datapack Version: [Download](https://www.planetminecraft.com/data-pack/spellboun
 _This wiki is currently a work in progess, more is to be added soon!_
 
 **General**
-- [Installation](https://github.com/AndresSplatus/Spellbound-Weapons/wiki/Installation)
-- [FAQ](https://github.com/AndresSplatus/Spellbound-Weapons/wiki/FAQ)
-- [License](https://github.com/AndresSplatus/Spellbound-Weapons/wiki/License)
-- [Translating](https://github.com/AndresSplatus/Spellbound-Weapons/wiki/Translating)
-- [Get Help](https://github.com/AndresSplatus/Spellbound-Weapons/wiki/Support)
+- [Installation](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Installation)
+- [FAQ](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/FAQ)
+- [License](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/License)
+- [Translating](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Translating)
+- [Get Help](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Support)
 
 ***
 
