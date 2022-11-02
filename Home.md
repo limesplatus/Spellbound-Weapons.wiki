@@ -1,6 +1,6 @@
 Welcome to the Spellbound Weapons wiki!
 
-![image](https://static.planetminecraft.com/files/image/minecraft/data-pack/2022/348/15326684-spellboundweaponsthumbnail_l.webp)
+![image](https://cdn.discordapp.com/attachments/748244223903400028/1037467418303410186/SpellboundWeaponsThumbnail3.png)
 
 Spellbound Weapons adds 21 new high quality designed weapons to your Minecraft world, each aimed to give players a new way of combatting mobs over the generic vanilla way of just upgrading your weapon across ore tiers. Some can be found in loot chests, some can be dropped by mobs. Each one has its own rarities, special quirks, and uses for their own situations
 
