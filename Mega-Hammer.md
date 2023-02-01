@@ -12,7 +12,9 @@ Durability: 251
 Bury Time: 1
 Repair Item: Iron Axe
 ```
-![image](https://cdn.discordapp.com/attachments/748244223903400028/1070124918898950224/Untitled408_20230131183415.PNG)
+
+![](https://cdn.discordapp.com/attachments/748244223903400028/1070315791947399188/Untitled408_20230131231314.PNG)
+
 
 
 ## Obtaining
