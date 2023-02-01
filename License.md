@@ -1,11 +1,6 @@
 
 <- [Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
 
-Modding creations of other creators is great for learning some things about how code in the modding scene works, but before you get to modifying my datapacks/mods, you'll need to read the license below and follow it.
-
-If you have any questions, feel free to ask on my [Discord Server](https://discord.gg/SyEGYGr5BF) or send me a DM.
-
-
 ***
 
 
