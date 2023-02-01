@@ -15,7 +15,7 @@ Repair Item: Fishing Rod
 ```
 
 ![](https://cdn.discordapp.com/attachments/748244223903400028/1070315792312316014/Untitled408_20230131232256.PNG)
-)
+
 
 
 ## Obtaining
