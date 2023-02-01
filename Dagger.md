@@ -31,6 +31,8 @@ Certain enchantments can enhance a spellbound weapon. The list below displays th
 
 You can drop the **Dagger** in a cauldron with a gold ingot, diamond, or iron ingot to change its texture variant. These texture changes are purely visual and will not change the damage or effects of the Dagger.
 
+*** ***
+
 ![image](https://cdn.discordapp.com/attachments/748244223903400028/1070125228694450226/15981549_l.png)
 
 *The small, yet fast swinging Dagger*
