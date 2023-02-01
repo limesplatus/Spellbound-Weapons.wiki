@@ -26,6 +26,7 @@ Certain enchantments can enhance a spellbound weapon. The list below displays th
 - Silk Touch: Gives you a Jump Boost when hitting foes
 - Fortune 3: Increases hit Speed Boost from level 1 -> level 2
 - Efficiency 2-5: Increases damage
+- Sharpness: Increases damage
 
 ## Variants
 
