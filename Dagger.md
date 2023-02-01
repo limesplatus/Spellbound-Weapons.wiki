@@ -21,7 +21,7 @@ Daggers can be found in the hands of naturally spawning zombies as a 1/10 chance
 
 ## Enchantment Enhancers
 
-Certain enchantments can enhance a spellbound weapon. The list below displays the enchantments that can be paired with **Dagger** to enhance its abilities. All weapons can utilize Unbreaking enchantments.
+Certain enchantments can enhance a spellbound weapon. The list below displays the enchantments that can be paired with **Dagger** to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
 - Silk Touch: Gives you a Jump Boost when hitting foes
 - Fortune 3: Increases hit Speed Boost from level 1 -> level 2
