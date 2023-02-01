@@ -4,9 +4,6 @@
 
 The Mega Hammer is a melee axe weapon that has a slow swing speed but deals huge knockback. When critical hitting mobs on a full swing, the mob will be buried into the ground for about a second.
 
-- Find it in Dungeon chests or village weaponsmith chests.
-- Repair Item: Iron Axe
-
 ```
 Type: Axe 
 Damage: 5
