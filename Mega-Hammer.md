@@ -26,11 +26,12 @@ Mega Hammers spawn as a guaranteed spawn in village weaponsmith chests and armor
 
 ## Enchantment Enhancers
 
-Certain enchantments can enhance a spellbound weapon. The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking enchantments.
+Certain enchantments can enhance a spellbound weapon. The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
 - Silk Touch: Does an area bury on nearby mobs
 - Fortune 3: Increases knockback power
 - Efficiency 2-5: Increases charge speed
+- Sharpness: Increases damage
 
 
 *** ***
