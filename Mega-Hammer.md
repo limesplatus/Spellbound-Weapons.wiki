@@ -31,6 +31,6 @@ Certain enchantments can enhance a spellbound weapon. The list below displays th
 
 *** ***
 
-![image](https://cdn.discordapp.com/attachments/748244223903400028/1070125228694450226/15981549_l.png)
+![image](https://cdn.discordapp.com/attachments/748244223903400028/1070135822772338758/15909590-unknown_l.png)
 
-*The small, yet fast swinging Dagger*
+*The Mega Hammer performing a critical hit and burying mobs*
