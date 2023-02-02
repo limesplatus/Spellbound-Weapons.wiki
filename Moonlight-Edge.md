@@ -1,0 +1,34 @@
+
+<- [Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
+
+## About
+
+The **Moonlight Edge** is shimmering sword, that turns your attacks into beams of light. These beams are released whenever you hit a 
+
+The Blowgun arrow can be blocked by a shield
+
+```
+Type: Bow
+Arrow Damage: 2
+Max Arrow Distance: 48 blocks
+Durability: 385
+Repair Item: Bow
+```
+![image](https://cdn.discordapp.com/attachments/748244223903400028/1070509076678705152/Untitled408_20230201200033.PNG)
+
+
+## Obtaining
+
+This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Moonlight Edge** is crafted by dropping the following items on top of a crafting table block:
+- 1 Diamond Sword
+- 1 Amethyst Shard
+- 1 Golden Apple
+- 1 Ender Pearl 
+
+
+
+## Enchantment Enhancers
+
+Certain enchantments can enhance a spellbound weapon. The list below displays the enchantments that can be paired with **Dagger** to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
+
+- Flame: Makes the arrow explode with a firework
