@@ -27,13 +27,6 @@ This weapon can be enchanted with any Sword enchantment.
 
 - Sweeping Edge 1-3: Lowers the charge time by 3 ticks (0.15 seconds) per level
 
-
-## Variants
-
-You can drop the **Dagger** in a cauldron with a gold ingot, diamond, or iron ingot to change its texture variant. These texture changes are purely visual and will not change the damage or effects of the Dagger.
-
-*** ***
-
-![image](https://cdn.discordapp.com/attachments/748244223903400028/1070125228694450226/15981549_l.png)
+![image](https://cdn.discordapp.com/attachments/748244223903400028/1070514216122990632/16385952_l.png)
 
 *The small, yet fast swinging Dagger*
