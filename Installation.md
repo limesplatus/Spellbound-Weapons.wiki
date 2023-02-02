@@ -35,6 +35,6 @@ This section covers the installation of the datapack version. The datapack versi
 2. Drag the datapack zip into the datapacks folder in the selected world
 3. Do not unzip it. Once its in the folder, leave and rejoin your game, and it should work!
 
-Because of the limitations of datapacks, the datapack version will not automatically come with textures that display on the client, you'll have to first install the resource pack, which you can find by clicking [here](https://www.planetminecraft.com/texture-pack/splatus-datapack-resources-v1-0-0/). This resource pack does not override vanilla textures, instead adds textures to the new Ultris items
+Because of the limitations of datapacks, the datapack version will not automatically come with textures that display on the client, you'll have to first install the resource pack, which you can find by clicking [here](https://www.planetminecraft.com/texture-pack/splatus-datapack-resources-v1-0-0/). This resource pack does not override vanilla textures, instead adds textures to the new items
 
 Resource packs can be installed in the options menu in Minecraft, then clicking "Resource Packs". Just drag and drop the resource pack zip into the list, hover over the resource pack icon, click the arrow and click "Done".
