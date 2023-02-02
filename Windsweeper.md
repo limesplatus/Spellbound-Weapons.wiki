@@ -7,6 +7,8 @@ Press sneak to release gushes of wind from a distance. Using the wind from a dis
  
 Face straight down and sneak to levitate with the wind.
 
+Windsweeper wind can be blocked with a shield without using up shield durability
+
 ```
 Type: Sword
 Damage: 5
