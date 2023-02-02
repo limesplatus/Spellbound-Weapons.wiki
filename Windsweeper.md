@@ -1,4 +1,6 @@
 
+<- [Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
+
 ## About
 
 The **Windsweeper** is a melee sword that slows down mobs you hit for a short time with sandy wind that deals a bit of damage.
