@@ -1,3 +1,6 @@
+
+<- [Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
+
 ## About
 
 The **Bone Wand** is a support item that on use allows you to place temporary bone blocks anywhere around you. Bone wand can be used in the offhand if wanted.
