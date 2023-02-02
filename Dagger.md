@@ -1,4 +1,6 @@
 
+<- [Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
+
 ## About
 
 The **Dagger** is a melee single-hitter, that swipes fast, but deals low damage. Additionally, when hitting a mob, the player hitting the mob will be given a small speed boost.
