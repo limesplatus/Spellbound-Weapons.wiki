@@ -3,7 +3,7 @@
 
 The **Witherblade** is a heavy swinging sword that deals damage overtime to mobs you hit, withering them away. As you damage mobs you'll start to gain souls that can be used to heal health.
 
-Heal your health by standing still and holding sneak for about 1 second.
+Heal your health by standing still and holding sneak for about 1 second after collecting 250 soul energy.
 
 ```
 Type: Sword
