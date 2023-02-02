@@ -1,4 +1,6 @@
 
+<- [Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
+
 ## About
 
 The **Blowgun** is a ranged weapon that shoots arrows quickly but breaks quickly. Unlike bows, when an arrow shot from a blowgun hits a mob, 90% of the time it'll drop the arrow back as an item.
