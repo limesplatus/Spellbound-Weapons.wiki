@@ -3,6 +3,8 @@
 
 The **Blowgun** is a ranged weapon that shoots arrows quickly but breaks quickly. Unlike bows, when an arrow shot from a blowgun hits a mob, 90% of the time it'll drop the arrow back as an item.
 
+The Blowgun arrow can be blocked by a shield
+
 ```
 Type: Bow
 Arrow Damage: 2
