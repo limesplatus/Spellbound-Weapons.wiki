@@ -1,4 +1,6 @@
 
+<- [Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
+
 ## About
 
 The **Witherblade** is a heavy swinging sword that deals damage overtime to mobs you hit, withering them away. As you damage mobs you'll start to gain souls that can be used to heal health.
