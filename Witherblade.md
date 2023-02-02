@@ -1,0 +1,39 @@
+
+## About
+
+The **Witherblade** is a heavy swinging sword that deals damage overtime to mobs you hit, withering them away. As you damage mobs you'll start to gain souls that can be used to heal health.
+
+Heal your health by standing still and holding sneak for about 1 second.
+
+```
+Type: Sword
+Damage: 5
+Withering Damage:
+Heal Amount: 3 hearts (6HP)
+Swing Speed: 1.8
+Durability: 1562
+Repair Item: Diamond Sword
+```
+
+![](https://cdn.discordapp.com/attachments/748244223903400028/1070315791276310630/Untitled408_20230131230848.PNG)
+
+
+
+## Obtaining
+
+**Witherblades** can spawn as chance loot in Nether Fortress chests but they can also be dropped by Wither Skeletons that 1/20 times hold a mildly broken **Witherblade**.
+
+## Enchantment Enhancers
+
+Certain enchantments can enhance a spellbound weapon. The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
+
+This weapon can be enchanted with any Sword enchantment.
+
+- Sweeping Edge 3: When performing a sweep with your sword, the withering will spread to nearby foes.
+
+
+*** ***
+
+![image](https://user-images.githubusercontent.com/67127955/216201365-2e0b0075-4736-447d-9934-619dea800c30.png)
+
+*Healing health with the Witherblade*
