@@ -10,7 +10,7 @@ Max Arrow Distance: 48 blocks
 Durability: 385
 Repair Item: Bow
 ```
-![image](https://cdn.discordapp.com/attachments/748244223903400028/1070124918898950224/Untitled408_20230131183415.PNG)
+![image](https://cdn.discordapp.com/attachments/748244223903400028/1070509076678705152/Untitled408_20230201200033.PNG)
 
 
 ## Obtaining
