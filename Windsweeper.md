@@ -3,9 +3,7 @@
 
 The **Windsweeper** is a melee sword that slows down mobs you hit for a short time with sandy wind that deals a bit of damage.
 
-Press sneak to release gushes of wind from a distance. Using the wind from a distance will still use your **Windsweeper**'s durability,
- 
-Face straight down and sneak to levitate with the wind.
+Press sneak to release gushes of wind from a distance. Using the wind from a distance will still use your **Windsweeper**'s durability. Face straight down and sneak to levitate with the wind. Levitating uses up more durability than just releasing wind.
 
 Windsweeper wind can be blocked with a shield without using up shield durability
 
