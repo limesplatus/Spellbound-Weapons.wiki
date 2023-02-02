@@ -3,14 +3,14 @@
 
 ## About
 
-The **Blowgun** is a ranged weapon that shoots arrows quickly but breaks quickly. Unlike bows, when an arrow shot from a blowgun hits a mob, 90% of the time it'll drop the arrow back as an item.
+The **Warped Crossbow** is a bow that warps your arrows to have zero-gravity and faster speed, at the cost of less damage.
 
-The zero-gravity  arrow can be blocked by a shield unless it is enchanted with piercing 
+The zero-gravity  arrow can be blocked by a shield unless it is enchanted with piercing.
 
 ```
 Type: Bow
 Arrow Damage: e
-Max Arrow Distance: 48 blocks
+Max Arrow Distance: 32 blocks
 Durability: 385
 Repair Item: Bow
 ```
@@ -20,15 +20,12 @@ Repair Item: Bow
 
 ## Obtaining
 
-This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Blowgun** is crafted by dropping the following items on top of a crafting table block:
-- 1 Bamboo
-- 1 Cobblestone
-- 1 Bone
+This weapon can be obtained via piglin bartering as a rare trade. You can also find it in bastion chests where it is also pretty rare.
 
 
 
 ## Enchantment Enhancers
 
-Certain enchantments can enhance a spellbound weapon. The list below displays the enchantments that can be paired with **Dagger** to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
+This weapon does not have enhancers, however it can utilize all Crossbow enchantments, Unbreaking and Mending enchantments.
 
 - Flame: Makes the arrow explode with a firework
