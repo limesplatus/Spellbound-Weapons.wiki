@@ -28,6 +28,8 @@ This weapon can be obtained via piglin bartering as a rare trade. You can also f
 
 This weapon does not have enhancers, however it can utilize all Crossbow enchantments, Unbreaking and Mending enchantments.
 
+***
+
 ![image](https://user-images.githubusercontent.com/67127955/216498166-1f7a7ab9-c547-46d2-889d-37734d43aefa.png)
 
 *An arrow from a **Warped Crossbow** flying in a perfectly straight path*
