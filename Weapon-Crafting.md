@@ -1,3 +1,5 @@
+<- [Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
+
 ## How It Works
 
 Crafting weapons here is a bit different from how you craft things in most mods. Instead of crafting inside the crafting table and placing your items on the grid, you’ll instead be dropping the item on top of the physical crafting table block.
