@@ -20,6 +20,9 @@ _This wiki is currently a work in progress, more is to be added soon!_
 - [Translating](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Translating)
 - [Get Help](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Support)
 
+**Mechanics**
+- [Weapon Crafting](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting)
+
 **All Weapons**
 - [Dagger](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Dagger)
 - [Mega Hammer](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Mega-Hammer)
