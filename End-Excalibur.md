@@ -5,9 +5,9 @@ The **End Excalibur** is a heavy sword, that when charged will deal massive area
 
 ```
 Type: Sword
-Damage: e
+Damage: 12
 Area Damage: 7
-Swing Speed: e
+Swing Speed: 0.5
 Charge Time: 2.5 Seconds
 Repair Item: Diamond Sword
 ```
@@ -25,7 +25,7 @@ Certain enchantments can enhance a spellbound weapon. The list below displays th
 
 This weapon can be enchanted with any Sword enchantment.
 
-- Sweeping Edge 1-3: Lowers the charge time by 3 ticks (0.15 seconds) per level
+- Sweeping Edge 1-3: Lowers the charge time by 2 ticks (0.1 seconds) per level
 
 ![image](https://cdn.discordapp.com/attachments/748244223903400028/1070514216122990632/16385952_l.png)
 
