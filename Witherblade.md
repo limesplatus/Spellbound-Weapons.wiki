@@ -9,12 +9,12 @@ Heal your health by standing still and holding sneak for about 1 second after co
 
 ```
 Type: Sword
-Damage: 5
-Withering Damage:
+Damage: 8
+Withering Damage: 3
 Heal Amount: 3 hearts (6HP)
-Swing Speed: 1.8
+Swing Speed: 0.8
 Durability: 1562
-Repair Item: Diamond Sword
+Grindstone Repair Item: Diamond Sword
 ```
 
 ![](https://cdn.discordapp.com/attachments/748244223903400028/1070315791276310630/Untitled408_20230131230848.PNG)
@@ -31,7 +31,7 @@ Certain enchantments can enhance a spellbound weapon. The list below displays th
 
 This weapon can be enchanted with any Sword enchantment.
 
-- Sweeping Edge 3: When performing a sweep with your sword, the withering will spread to nearby foes.
+- Sweeping Edge 3: When performing a sweep with your sword, 2 withering damage will spread to nearby foes.
 
 
 *** ***
