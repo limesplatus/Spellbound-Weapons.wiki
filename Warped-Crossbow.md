@@ -27,5 +27,3 @@ This weapon can be obtained via piglin bartering as a rare trade. You can also f
 ## Enchantment Enhancers
 
 This weapon does not have enhancers, however it can utilize all Crossbow enchantments, Unbreaking and Mending enchantments.
-
-- Flame: Makes the arrow explode with a firework
