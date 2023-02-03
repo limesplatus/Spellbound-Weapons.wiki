@@ -30,6 +30,7 @@ This weapon is obtained by crafting it, in which you can see its recipe by using
 ## Enchantment Enhancers
 
 
-The list below displays the enchantments that can be paired with **Blowgun** to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
+
+The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
 - Flame: Makes the arrow explode with a firework
