@@ -1,0 +1,41 @@
+
+## About
+
+The **Thorn Blossom** is a lush sword that allows you to quickly move around with a grapple like vine. When landing, the vine will release a bunch of thorns.
+
+Release a grappling thorn vine by pressing sneak.
+
+If you grapple but hit a block or mob on the way grappling, you will take damage. Gravity is still in effect whilst grappling.
+
+```
+Type: Sword
+Damage: 6
+Thorn Damage: 5
+Swing Speed: 1.6
+Grapple Vine Range: 5 blocks
+Repair Item: Iron Sword
+```
+
+![image](https://user-images.githubusercontent.com/67127955/216499975-781272a7-0f0c-408f-ab7c-b5a7c0bc142e.png)
+
+## Obtaining
+
+This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Thorn Blossom** is crafted by dropping the following items on top of a crafting table block:
+- 1 Iron Sword
+- 1 Spore Blossom
+- 64 Copper Ingots
+- 64 Wheat
+
+
+## Enchantment Enhancers
+
+
+The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
+
+This weapon can be enchanted with any Sword enchantment.
+
+- Sweeping Edge 1-3: Increases the range of the vine grapple.
+
+![image](https://user-images.githubusercontent.com/67127955/216500538-b003a7bc-c23a-4150-98a9-30a3a1097fc7.png)
+
+*Using the grapple vine downward to create a barrage of thorns to mobs around the wielder.*
