@@ -23,11 +23,12 @@ Grindstone Repair Item: Diamond Sword
 
 ## Obtaining
 
-**Witherblades** can spawn as chance loot in Nether Fortress chests but they can also be dropped by Wither Skeletons that 1/20 times hold a mildly broken **Witherblade**.
+**Witherblades** can spawn as chance loot in Nether Fortress chests but they can also be dropped by Wither Skeletons that 1/20 times hold a mildly broken version.
 
 ## Enchantment Enhancers
 
-Certain enchantments can enhance a spellbound weapon. The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
+
+The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
 This weapon can be enchanted with any Sword enchantment.
 
