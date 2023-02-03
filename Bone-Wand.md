@@ -14,7 +14,7 @@ Type: Wand
 Bone Block Duration: 3 seconds
 Durability: 192
 Technical Durability: 64
-Repair Item: Fishing Rod
+Grindstone Repair Item: Fishing Rod
 ```
 
 ![](https://cdn.discordapp.com/attachments/748244223903400028/1070315792312316014/Untitled408_20230131232256.PNG)
