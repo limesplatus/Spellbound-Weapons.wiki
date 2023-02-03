@@ -3,16 +3,16 @@
 
 ## About
 
-The **Warped Crossbow** is a bow that warps your arrows to have zero-gravity and faster speed, at the cost of less damage.
+The **Warped Crossbow** is a crossbow that warps your arrows to have zero-gravity and faster speed, at the cost of less damage.
 
 The zero-gravity  arrow can be blocked by a shield unless it is enchanted with piercing.
 
 ```
-Type: Bow
-Arrow Damage: e
-Max Arrow Distance: 32 blocks
+Type: Crossbow
+Arrow Damage: 6
+Max Arrow Distance: 48 blocks
 Durability: 385
-Repair Item: Bow
+Repair Item: Crossbow
 ```
 
 ![](https://cdn.discordapp.com/attachments/748244223903400028/1070677919044739143/Untitled408_20230202070919.PNG)
