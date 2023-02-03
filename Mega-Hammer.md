@@ -11,11 +11,11 @@ When critical hitting mobs on a full swing, the mob will be buried into the grou
 
 ```
 Type: Axe 
-Damage: 5
-Swing Speed: 1.8
-Durability: 251
+Damage: 11
+Swing Speed: 0.5
+Durability: 250
 Bury Time: 1
-Repair Item: Iron Axe
+Grindstone Repair Item: Iron Axe
 ```
 
 ![](https://cdn.discordapp.com/attachments/748244223903400028/1070315791947399188/Untitled408_20230131231314.PNG)
