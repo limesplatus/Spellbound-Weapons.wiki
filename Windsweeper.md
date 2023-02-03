@@ -11,11 +11,11 @@ Windsweeper wind can be blocked with a shield without using up shield durability
 
 ```
 Type: Sword
-Damage: 5
+Damage: 6
 Swing Speed: 1.8
-Durability: 251
+Durability: 250
 Wind Speed: 8 blocks per second
-Repair Item: Iron Sword
+Grindstone Repair Item: Iron Sword
 ```
 
 ![](https://cdn.discordapp.com/attachments/748244223903400028/1070315792773685258/Untitled408_20230131232352.PNG)
