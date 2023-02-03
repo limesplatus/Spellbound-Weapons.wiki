@@ -1,3 +1,5 @@
+<- [Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
+
 ## Obtaining Items in Creative Mode
 
 To obtain a Spellbound Weapons in creative mode, run the command `/function 1_splatus:spellbound/item_list` in chat.
