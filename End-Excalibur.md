@@ -21,7 +21,8 @@ Repair Item: Diamond Sword
 
 ## Enchantment Enhancers
 
-Certain enchantments can enhance a spellbound weapon. The list below displays the enchantments that can be paired with **End Excalibur** to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
+
+The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
 This weapon can be enchanted with any Sword enchantment.
 
