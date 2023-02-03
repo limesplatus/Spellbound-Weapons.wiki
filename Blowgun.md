@@ -25,6 +25,7 @@ This weapon is obtained by crafting it, in which you can see its recipe by using
 - 1 Cobblestone
 - 1 Bone
 
+More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting).
 
 
 ## Enchantment Enhancers
