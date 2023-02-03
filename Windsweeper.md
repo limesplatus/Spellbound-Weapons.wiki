@@ -36,7 +36,8 @@ This weapon is obtained by crafting it, in which you can see its recipe by using
 
 
 
-The list below displays the enchantments that can be paired with **Windsweeper** to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
+
+The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
 This weapon can be enchanted with any Sword enchantment.
 
