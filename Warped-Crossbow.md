@@ -20,7 +20,7 @@ Grindstone Repair Item: Crossbow
 
 ## Obtaining
 
-This weapon can be obtained via piglin bartering as a rare trade. You can also find it in bastion chests where it is also pretty rare.
+This weapon can be obtained via piglin bartering as a rare trade. You can also find it in Bastion Remnant chests where it is also pretty rare (Generates x2 more often in bastion "treasure" chests than bastion "other" chests).
 
 
 
