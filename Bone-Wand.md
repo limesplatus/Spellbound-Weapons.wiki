@@ -35,6 +35,6 @@ The list below displays the enchantments that can be paired with this weapon to 
 
 *** ***
 
-![image](https://user-images.githubusercontent.com/67127955/216494963-411dd16e-4af7-46cf-84be-433e3013d247.png)
+![image](https://user-images.githubusercontent.com/67127955/216495272-ab2037d5-aaea-4b19-9f1e-d52bb9974240.png)
 
 *The bone wand being used to escape mobs*
