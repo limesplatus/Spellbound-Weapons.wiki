@@ -12,7 +12,7 @@ Type: Crossbow
 Arrow Damage: 6
 Max Arrow Distance: 48 blocks
 Durability: 385
-Repair Item: Crossbow
+Grindstone Repair Item: Crossbow
 ```
 
 ![](https://cdn.discordapp.com/attachments/748244223903400028/1070677919044739143/Untitled408_20230202070919.PNG)
