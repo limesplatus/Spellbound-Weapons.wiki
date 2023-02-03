@@ -3,18 +3,22 @@
 
 ## About
 
-The **Moonlight Edge** is shimmering sword, that turns your attacks into beams of light. These beams are released whenever you hit a 
+The **Moonlight Edge** is shimmering sword, that turns your attacks into beams of light that can go through multiple mobs. These beams are released whenever you hit a foe or at will by pressing sneak to release heavier beams from a distance.
 
-The Blowgun arrow can be blocked by a shield
+Moonlight Edge beams can be blocked with a shield
 
 ```
-Type: Bow
-Arrow Damage: 2
-Max Arrow Distance: 48 blocks
-Durability: 385
-Repair Item: Bow
+Type: Sword
+Damage: 7
+Beam Damage: 1
+Heavy Beam Damage: 8
+Swing Speed: 1.3
+Heavy Beam Charge Time: 3 Seconds
+Heavy Beam Speed: 25 blocks per second
+Repair Item: Diamond Sword
+
 ```
-![image](https://cdn.discordapp.com/attachments/748244223903400028/1070509076678705152/Untitled408_20230201200033.PNG)
+![image](https://cdn.discordapp.com/attachments/748244223903400028/1070705584015425566/Untitled408_20230202090052.PNG)
 
 
 ## Obtaining
@@ -29,6 +33,12 @@ This weapon is obtained by crafting it, in which you can see its recipe by using
 
 ## Enchantment Enhancers
 
-Certain enchantments can enhance a spellbound weapon. The list below displays the enchantments that can be paired with **Dagger** to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
+The list below displays the enchantments that can be paired with **Moonlight Edge** to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
-- Flame: Makes the arrow explode with a firework
+This weapon can be enchanted with any Sword enchantment.
+
+- Sweeping Edge 3: Makes heavy beams move 20% faster
+
+![image](https://user-images.githubusercontent.com/67127955/216491884-f3c24981-0816-40bb-8ce9-2406d7a87818.png)
+
+*A Moonlight Edge heavy beam being used against a horde of zombies*
