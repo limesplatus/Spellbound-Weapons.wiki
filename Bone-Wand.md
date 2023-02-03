@@ -28,7 +28,8 @@ Bone Wands are dropped from skeletons exploded by a Charged Creeper. They can al
 
 ## Enchantment Enhancers
 
-Certain enchantments can enhance a spellbound weapon. The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
+
+The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
 - Luck of the Sea 1-3 or Lure 1-3: Increases bone block time by 1 second per level
 
