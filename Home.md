@@ -23,7 +23,6 @@ _This wiki is currently a work in progress, more is to be added soon!_
 **Mechanics**
 
 - [Creative Mode and Settings](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/commands)
-
 - [Weapon Crafting](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting)
 
 **All Weapons**
