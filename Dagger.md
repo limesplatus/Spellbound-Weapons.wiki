@@ -11,7 +11,7 @@ Damage: 5
 Swing Speed: 1.8
 Durability: 251
 Speed Boost Level: 1
-Repair Item: Iron Shovel
+Grindstone Repair Item: Iron Shovel
 ```
 ![image](https://cdn.discordapp.com/attachments/748244223903400028/1070124918898950224/Untitled408_20230131183415.PNG)
 
