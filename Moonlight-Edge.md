@@ -40,6 +40,10 @@ This weapon can be enchanted with any Sword enchantment.
 
 - Sweeping Edge 3: Makes heavy beams move 20% faster
 
+
+***
+
+
 ![image](https://user-images.githubusercontent.com/67127955/216491884-f3c24981-0816-40bb-8ce9-2406d7a87818.png)
 
 *A Moonlight Edge heavy beam being used against a horde of zombies*
