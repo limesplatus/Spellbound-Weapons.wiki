@@ -33,7 +33,8 @@ This weapon is obtained by crafting it, in which you can see its recipe by using
 
 ## Enchantment Enhancers
 
-The list below displays the enchantments that can be paired with **Moonlight Edge** to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
+
+The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
 This weapon can be enchanted with any Sword enchantment.
 
