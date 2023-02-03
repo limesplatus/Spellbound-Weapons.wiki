@@ -35,6 +35,6 @@ The list below displays the enchantments that can be paired with this weapon to 
 
 *** ***
 
-![image](https://cdn.discordapp.com/attachments/748244223903400028/1070125228694450226/15981549_l.png)
+![image](https://user-images.githubusercontent.com/67127955/216494671-d2faafb1-e0af-4e31-9fab-be4751e7b0e6.png)
 
 *The bone wand being used to escape zombies in a cave*
