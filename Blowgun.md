@@ -11,8 +11,9 @@ The Blowgun arrow can be blocked by a shield
 Type: Bow
 Arrow Damage: 2
 Max Arrow Distance: 48 blocks
-Durability: 385
-Repair Item: Bow
+Durability: 128
+Technical Durability: 385
+Grindstone Repair Item: Bow
 ```
 ![image](https://cdn.discordapp.com/attachments/748244223903400028/1070509076678705152/Untitled408_20230201200033.PNG)
 
