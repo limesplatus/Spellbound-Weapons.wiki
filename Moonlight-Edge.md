@@ -29,6 +29,7 @@ This weapon is obtained by crafting it, in which you can see its recipe by using
 - 1 Golden Apple
 - 1 Ender Pearl 
 
+More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting).
 
 
 ## Enchantment Enhancers
