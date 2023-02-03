@@ -8,8 +8,10 @@ The **Dagger** is a melee single-hitter, that swipes fast, but deals low damage.
 ```
 Type: Single-Hitter 
 Damage: 5
-Swing Speed: 1.8
-Durability: 251
+Damage with Efficiency V: 7
+Swing Speed: 1.85
+Durability: 125
+Technical Durability: 250
 Speed Boost Level: 1
 Grindstone Repair Item: Iron Shovel
 ```
