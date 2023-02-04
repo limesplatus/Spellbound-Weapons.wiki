@@ -39,7 +39,7 @@ More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellb
 The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
 - Lure 2-3: Decreases weapon cooldown by 0.4 seconds per level.
-- Luck of the Sea 3: Speeds up Ice Block by +10 blocks per second.
+- Luck of the Sea 3: Speeds up smoking fireball by +10 blocks per second and makes its explosion place more fire.
 
 *** ***
 
