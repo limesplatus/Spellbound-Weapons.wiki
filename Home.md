@@ -24,7 +24,7 @@ _This wiki is currently a work in progress, more is to be added soon!_
 
 - [Creative Mode and Settings](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/commands)
 - [Weapon Crafting](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting)
-- [Nether Staffs](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Nether-Staffs)
+- [Nether Staffs / Empty Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Nether-Staffs)
 
 **All Weapons**
 - [Dagger](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Dagger)
