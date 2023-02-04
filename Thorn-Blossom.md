@@ -13,6 +13,7 @@ Damage: 6.5
 Thorn Damage: 5
 Swing Speed: 1.6
 Grapple Vine Range: 5 blocks
+Durability: 250
 Repair Item: Iron Sword
 ```
 
