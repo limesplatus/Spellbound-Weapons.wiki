@@ -9,10 +9,10 @@ Moonlight Edge beams can be blocked with a shield
 
 ```
 Type: Sword
-Damage: 7
+Damage: 7.5
 Beam Damage: 1
 Heavy Beam Damage: 8
-Swing Speed: 1.3
+Swing Speed: 1.2
 Heavy Beam Charge Time: 3 Seconds
 Heavy Beam Speed: 25 blocks per second
 Repair Item: Diamond Sword
