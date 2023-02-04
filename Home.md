@@ -13,17 +13,18 @@ Datapack Version: [Download](https://www.planetminecraft.com/data-pack/spellboun
 # **Pages**
 _This wiki is currently a work in progress, more is to be added soon!_
 
-**General**
+**Main**
 - [Installation](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Installation)
 - [FAQ](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/FAQ)
 - [License](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/License)
 - [Translating](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Translating)
 - [Get Help](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Support)
 
-**Mechanics**
+**Spellbound General**
 
 - [Creative Mode and Settings](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/commands)
 - [Weapon Crafting](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting)
+- [Nether Staffs](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Nether-Staffs)
 
 **All Weapons**
 - [Dagger](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Dagger)
