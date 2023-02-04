@@ -18,8 +18,7 @@ Technical Durability: 64
 Grindstone Repair Item: Fishing Rod
 ```
 
-![](https://cdn.discordapp.com/attachments/748244223903400028/1070315792312316014/Untitled408_20230131232256.PNG)
-
+![image](https://user-images.githubusercontent.com/67127955/216745895-7d943949-36f0-4984-a2e1-849016e7bf46.png)
 
 
 ## Obtaining
