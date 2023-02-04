@@ -3,7 +3,7 @@
 
 ## About
 
-The Nether Staffs are a group of Spellbound Weapons, composed of the [Fire Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Fire-Staff), [Ice Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Ice-Staff), and [Electric Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Electric-Staff). These staffs are mainly support items aid to help you in combatting with a main weapon
+The Nether Staffs are a group of Spellbound Weapons, composed of the [Fire Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Fire-Staff), [Ice Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Ice-Staff), and [Electric Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Electric-Staff). These staffs are mainly support items aimmed to help you in combatting with a main weapon
 
 The Nether Staffs are very similar. They are all repaired with the same grinstone item, a Fishing Rod, and have the same enchantment enhancers. They also have the same cooldown times and durability.
 
