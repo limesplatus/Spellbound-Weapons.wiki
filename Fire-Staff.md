@@ -18,8 +18,7 @@ Technical Durability: 64
 Grindstone Repair Item: Fishing Rod
 ```
 
-![image](https://user-images.githubusercontent.com/67127955/216745895-7d943949-36f0-4984-a2e1-849016e7bf46.png)
-
+![image](https://user-images.githubusercontent.com/67127955/216746501-acb2c2c8-d182-4479-91e3-abd73151cc32.png)
 
 ## Obtaining
 
@@ -44,6 +43,6 @@ The list below displays the enchantments that can be paired with this weapon to 
 
 *** ***
 
-![image](https://user-images.githubusercontent.com/67127955/216746487-2d915ab4-d94b-47b7-8932-5efb3519da66.png)
+![image](https://user-images.githubusercontent.com/67127955/216746506-71ff58aa-b3a4-4af6-a4e0-8fc78554e936.png)
 
 *A Smoking Fireball landing and exploding with fire*
