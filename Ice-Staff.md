@@ -11,6 +11,7 @@ Ice Block projectiles from this staff can be blocked by a shield
 
 ```
 Type: Wand
+Damage: 6
 Freeze Time: 0.75 seconds
 Ice Block Speed: 10 blocks per second
 Durability: 128
@@ -26,7 +27,7 @@ Grindstone Repair Item: Fishing Rod
 
 This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Ice Staff** is crafted by dropping the following items on top of a crafting table block:
 
-- 1 [Empty Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Empty-Staff).
+- [1 Empty Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Empty-Staff).
 - 1 Packed Ice
 
 Click the "Empty Staff" text highlighted in blue to see how to obtain that ingredient and more info about it.
