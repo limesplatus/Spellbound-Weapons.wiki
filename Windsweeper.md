@@ -11,7 +11,7 @@ Windsweeper wind can be blocked with a shield without using up shield durability
 
 ```
 Type: Sword
-Damage: 6
+Damage: 6.5
 Swing Speed: 1.8
 Durability: 250
 Wind Speed: 8 blocks per second
