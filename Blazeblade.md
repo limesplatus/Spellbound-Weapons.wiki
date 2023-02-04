@@ -6,7 +6,7 @@
 
 The **Blazeblade** is a heavy swinging sword that sets mobs on fire and allows you to release charged explosions of fire to push surrounding mobs away.
 
-Hit a mob to ignite your **Blazeblade**, than hold sneak and stay still to release an explosion.
+Hit a mob to ignite your **Blazeblade**, then hold sneak to release an explosion.
 
 ```
 Type: Sword
