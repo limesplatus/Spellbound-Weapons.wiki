@@ -11,7 +11,7 @@ Ice Block projectiles from this staff can be blocked by a shield
 
 ```
 Type: Wand
-Damage: 6
+Damage: 3
 Freeze Time: 0.75 seconds
 Ice Block Speed: 10 blocks per second
 Durability: 128
@@ -41,8 +41,8 @@ More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellb
 The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
 - Lure 2-3: Decreases weapon cooldown by 0.4 seconds per level.
-- Luck of the Sea 2: Speeds up Ice Block by +2 blocks per second.
-- Luck of the Sea 3: Makes the freeze time 1 full second and speeds up Ice Block by +4 blocks per second.
+- Luck of the Sea 2: Speeds up Ice Block movement from 0.5 BPS -> 0.7
+- Luck of the Sea 3: Increases freeze time from 0.75 -> 1 full second and speeds up Ice Block movement from 0.5 BPS -> 0.9
 
 *** ***
 
