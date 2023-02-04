@@ -5,7 +5,7 @@ The **End Excalibur** is a heavy sword, that when charged will deal massive area
 
 ```
 Type: Sword
-Damage: 12
+Damage: 15
 Area Damage: 7
 Swing Speed: 0.5
 Charge Time: 2.5 Seconds
