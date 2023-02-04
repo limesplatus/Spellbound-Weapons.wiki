@@ -9,7 +9,7 @@ If you grapple but hit a block or mob on the way grappling, you will take damage
 
 ```
 Type: Sword
-Damage: 6
+Damage: 6.5
 Thorn Damage: 5
 Swing Speed: 1.6
 Grapple Vine Range: 5 blocks
