@@ -1,6 +1,8 @@
 ## Merging Netherite with your Weapon
 
-Weapons in Spellbound Weapons that have Diamond as their base item can be merged with a netherite ingot in a smithing table, but in doing so your weapon will be burned. Weapons that are burned will remove their functionality and give them a burned texture. Weapons that are burned with netherite can be reverted back by simply dropping them on the ground
+Weapons in Spellbound Weapons that have Diamond as their base item can be merged with a netherite ingot in a smithing table, but in doing so your weapon will be burned. Weapons that are burned will remove their functionality and give them a burned texture.
+
+**Weapons that are burned with netherite can be reverted back by simply dropping them on the ground**
 
 ## Weapons
 The following items can be merged with netherite with no functionality:
