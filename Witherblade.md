@@ -14,7 +14,7 @@ Type: Sword
 Damage: 8
 Withering Damage: 3
 Heal Amount: 3 hearts (6HP)
-Swing Speed: 0.8
+Swing Speed: 0.9
 Durability: 1562
 Grindstone Repair Item: Diamond Sword
 ```
