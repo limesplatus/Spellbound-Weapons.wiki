@@ -9,6 +9,8 @@ Press sneak to release gushes of wind from a distance. Using the wind from a dis
 
 Windsweeper wind can be blocked with a shield without using up shield durability
 
+This weapon will not react well to being merged with netherite. Read more by about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
+
 ```
 Type: Sword
 Damage: 6.5
