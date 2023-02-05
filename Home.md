@@ -25,6 +25,7 @@ _This wiki is currently a work in progress, more is to be added soon!_
 - [Creative Mode and Settings](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/commands)
 - [Weapon Crafting](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting)
 - [Nether Staffs / Empty Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Nether-Staffs)
+- [Netherite and Weapons](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons)
 
 **All Weapons** - Sort by [Repair Item](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Sort-Repair-Item)
 - [Dagger](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Dagger)
