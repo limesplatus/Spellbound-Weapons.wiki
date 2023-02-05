@@ -37,13 +37,7 @@ More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellb
 
 ## Enchantment Enhancers
 
-
-The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
-
-This weapon can be enchanted with any Sword enchantment.
-
-- Sweeping Edge 1-3: Lowers the charge time by 2 ticks (0.1 seconds) per level
-
+This weapon does not have enhancers, however it can utilize all Sword enchantments, Unbreaking and Mending enchantments.
 
 ## Variants
 
