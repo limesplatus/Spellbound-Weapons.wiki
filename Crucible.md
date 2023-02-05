@@ -3,11 +3,13 @@
 
 The **Crucible** is a heavy sword that radiates a bright, heated energy and can harvest the energy of mobs and convert into a shockwave of energy.
 
-Release Crucible energy by pressing sneak when you have harvested at least 500 energy on your energy meter.
+Release **Crucible** energy by pressing sneak when you have harvested at least 500 energy on your energy meter.
 
-Your Crucible passively loses 4 energy every second. Crucible energy meter caps at 540, so it may deplete if you don't hit any mobs within 10 seconds of a full charge.
+Your **Crucible** passively loses 4 energy every second. **Crucible** energy meter caps at 540, so it may deplete if you don't hit any mobs within 10 seconds of a full charge.
 
-Crucible shockwave cannot be blocked by a shield.
+**Crucible** shockwave cannot be blocked by a shield.
+
+This weapon will not react well to being merged with netherite. Read more by about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
 
 ```
 Type: Sword
@@ -24,7 +26,7 @@ Repair Item: Diamond Sword
 
 ## Obtaining
 
-The Crucible is found in its broken form, Broken Crucible, in Bastion Remnant chest. (1/3 chance in bastion "treasure" chests and 1/7 in bastion "other" chests).
+The **Crucible** is found in its broken form, Broken Crucible, in Bastion Remnant chest. (1/3 chance in bastion "treasure" chests and 1/7 in bastion "other" chests).
 
 Once you have obtained the broken form, the filled form is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Crucible** is crafted by dropping the following items on top of a crafting table block:
 
