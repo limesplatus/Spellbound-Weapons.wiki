@@ -11,6 +11,7 @@ Your **Crucible** passively loses 4 energy every second. **Crucible** energy met
 
 This weapon will not react well to being merged with netherite. Read more by about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
 
+
 ```
 Type: Sword
 Damage: 8.5
