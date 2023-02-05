@@ -7,6 +7,9 @@ The **Moonlight Edge** is shimmering sword, that turns your attacks into beams o
 
 Moonlight Edge beams can be blocked with a shield
 
+This weapon will not react well to being merged with netherite. Read more by about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
+
+
 ```
 Type: Sword
 Damage: 7.5
