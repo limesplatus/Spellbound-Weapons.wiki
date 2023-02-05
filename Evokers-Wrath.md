@@ -4,9 +4,9 @@
 
 ## About
 
-The **Blazeblade** is a heavy swinging sword that sets mobs on fire and allows you to release charged explosions of fire to push surrounding mobs away.
+The **Evokers Wrath** is a scythe that allows you to summon evoker fangs all around a mob or in a line. The lines of fangs will glide over the terrain it encounters up to area 3 blocks high.
 
-Hit a mob to ignite your **Blazeblade**, then hold sneak to release an explosion.
+Performing a critical hit on a mob will surround them in fangs.
 
 ```
 Type: Sword
@@ -31,7 +31,8 @@ The list below displays the enchantments that can be paired with this weapon to 
 
 This weapon can be enchanted with any Sword enchantment.
 
-- Sweeping Edge 2-3: Increases fang line distance by +3 blocks per level.
+- Sweeping Edge 2: Increases fang line distance from 11 -> 14 blocks
+- Sweeping Edge 3: Increases fang line distance from 11 -> 17 blocks
 
 
 *** ***
