@@ -7,6 +7,8 @@ The **Witherblade** is a heavy swinging sword that deals damage overtime to mobs
 
 Heal your health by standing still and holding sneak for about 1 second after collecting 250 soul energy.
 
+This weapon will not react well to being merged with netherite. Read more by about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
+
 ```
 Type: Sword
 Damage: 8
