@@ -24,7 +24,16 @@ Repair Item: Diamond Sword
 
 ## Obtaining
 
-The Crucible is found in its broken form in Bastion Remnant chest. (1/3 chance in bastion "treasure" chests and 1/7 in bastion "other" chests).
+The Crucible is found in its broken form, Broken Crucible, in Bastion Remnant chest. (1/3 chance in bastion "treasure" chests and 1/7 in bastion "other" chests).
+
+Once you have obtained the broken form, the filled form is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Crucible** is crafted by dropping the following items on top of a crafting table block:
+
+- 1 Broken Crucible
+- 1 Redstone Block
+- 1 Wither Skeleton Skull
+- 1 Netherite Ingot
+
+More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting).
 
 ## Enchantment Enhancers
 
@@ -35,6 +44,18 @@ This weapon can be enchanted with any Sword enchantment.
 
 - Sweeping Edge 1-3: Lowers the charge time by 2 ticks (0.1 seconds) per level
 
-![image](https://cdn.discordapp.com/attachments/748244223903400028/1070514216122990632/16385952_l.png)
 
-*The small, yet fast swinging Dagger*
+## Variants
+
+You can drop the **Crucible** in a cauldron with any dye of vanilla's 16 dyes to change its texture and particle variant. These texture changes are purely visual and will not change the damage or effects of the Crucible.
+
+![image](https://user-images.githubusercontent.com/67127955/216801047-171d8c65-fa87-4e1d-99d9-b2abe367d340.png)
+
+*All 16 Crucible variant colors*
+
+*** ***
+
+
+![image](https://user-images.githubusercontent.com/67127955/216800995-cba5cb63-fe09-470b-b0ea-b75875496090.png)
+
+*Releasing the Crucible shockwave with the green variant*
