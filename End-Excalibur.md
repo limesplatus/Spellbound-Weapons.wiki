@@ -3,6 +3,8 @@
 
 The **End Excalibur** is a heavy sword, that when charged will deal massive area damage in a flurry of end particles to the mob you hit and to nearby mobs.
 
+This weapon will not react well to being merged with netherite. Read more by about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
+
 ```
 Type: Sword
 Damage: 15
