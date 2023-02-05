@@ -32,4 +32,4 @@ This weapon can be enchanted with any Sword enchantment.
 
 ![image](https://cdn.discordapp.com/attachments/748244223903400028/1070514216122990632/16385952_l.png)
 
-*The small, yet fast swinging Dagger*
+*Performing huge area damage with the End Excalibur*
