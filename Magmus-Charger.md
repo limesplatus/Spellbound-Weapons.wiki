@@ -18,7 +18,7 @@ Durability: 385
 Grindstone Repair Item: Bow
 ```
 
-![](https://cdn.discordapp.com/attachments/748244223903400028/1070677919044739143/Untitled408_20230202070919.PNG)
+![image](https://user-images.githubusercontent.com/67127955/217674573-169e65d4-6ec7-4c09-bf6b-b8d6bdc7759a.png)
 
 
 ## Obtaining
@@ -41,6 +41,7 @@ If aimed directly below yourself, a special firework sound effect is played and 
 
 This weapon has a hidden variant in the code that changes its particles to be soul fire flames.
 
-![image](https://user-images.githubusercontent.com/67127955/216498166-1f7a7ab9-c547-46d2-889d-37734d43aefa.png)
+![image](https://user-images.githubusercontent.com/67127955/217674912-0044ed20-c0bf-4f8c-b15f-a3baeea1e93e.png)
 
-*An arrow from a **Warped Crossbow** flying in a perfectly straight path*
+
+*The two charge state explosions of the Magmus Charger*
