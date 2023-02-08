@@ -40,7 +40,7 @@ _This wiki is currently a work in progress, more is to be added soon!_
 - [Fire Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Fire-Staff)
 - [Ice Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Ice-Staff)
 - [Electric Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Electric-Staff)
-- [Magmus Bow](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Magmus-Bow)
+- [Magmus Bow](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Magmus-Charger)
 - [Warped Crossbow](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Warped-Crossbow)
 - [Chainfiring Crossbow](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Chainfiring-Crossbow)
 - [Thorn Blossom](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Thorn-Blossom)
