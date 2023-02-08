@@ -9,6 +9,8 @@ This bow has two charge states, its first state takes 0.45 seconds to charge, an
 
 Arrows from the first charge state can be blocked with a shield but final state arrows cannot be blocked with a shield.
 
+Arrows fired from this weapon can glide and bounce on lava. If aimed directly below yourself, a special firework sound effect is played and you are sent flying upward.
+
 
 ```
 Type: Bow
@@ -38,14 +40,6 @@ More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellb
 This weapon does not have enhancers, however it can utilize all Crossbow enchantments, Unbreaking and Mending enchantments.
 
 ***
-
-## Trivia
-
-Arrows fired from this weapon can glide and bounce on lava.
-
-If aimed directly below yourself, a special firework sound effect is played and you are sent flying upward.
-
-This weapon has a hidden variant in the code that changes its particles to be soul fire flames.
 
 ![image](https://user-images.githubusercontent.com/67127955/217675061-35db0aea-6089-4762-8cc3-cc24df71ab28.png)
 
