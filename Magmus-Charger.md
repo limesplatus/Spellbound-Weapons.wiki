@@ -23,8 +23,6 @@ Grindstone Repair Item: Bow
 
 ## Obtaining
 
-## Obtaining
-
 This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Magmus Charger** is crafted by dropping the following items on top of a crafting table block:
 - 1 Bow
 - 1 Netherite Ingot
