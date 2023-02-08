@@ -23,7 +23,15 @@ Grindstone Repair Item: Bow
 
 ## Obtaining
 
-This weapon can be obtained via piglin bartering as a rare trade. You can also find it in Bastion Remnant chests where it is also pretty rare (Generates x2 more often in bastion "treasure" chests than bastion "other" chests).
+## Obtaining
+
+This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Magmus Charger** is crafted by dropping the following items on top of a crafting table block:
+- 1 Bow
+- 1 Netherite Ingot
+- 1 Fire Charge
+
+More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting).
+
 
 
 
@@ -41,7 +49,6 @@ If aimed directly below yourself, a special firework sound effect is played and 
 
 This weapon has a hidden variant in the code that changes its particles to be soul fire flames.
 
-![image](https://user-images.githubusercontent.com/67127955/217674912-0044ed20-c0bf-4f8c-b15f-a3baeea1e93e.png)
+![image](https://user-images.githubusercontent.com/67127955/217675061-35db0aea-6089-4762-8cc3-cc24df71ab28.png)
 
-
-*The two charge state explosions of the Magmus Charger*
+*Fiery arrows of the Magmus Charger*
