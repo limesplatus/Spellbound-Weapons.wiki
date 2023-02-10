@@ -34,6 +34,6 @@ More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellb
 
 This weapon does not have enhancers, however it can utilize all Sword enchantments, Unbreaking and Mending enchantments.
 
-![image](https://cdn.discordapp.com/attachments/748244223903400028/1070514216122990632/16385952_l.png)
+![image](https://user-images.githubusercontent.com/67127955/217967814-e558fd42-79c6-4018-980b-96edef0e72fc.png)
 
-*Performing huge area damage with the End Excalibur*
+*Using the water dash to spring out of water*
