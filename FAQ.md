@@ -1,6 +1,9 @@
 
 <- [Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
 
+Answers to question you may have about Spellbound Weapons! If you have any questions not listed below, ask about in my [Discord Server](https://discord.gg/XZVARKkjwt) and me and the community will assist.
+
+
 ### Q: Are these items in the Creative Mode item menu?
 Read more about this by clicking [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Commands)
 
@@ -27,6 +30,3 @@ View more information relating to modifying, sharing and using this datapack in 
 
 ### Q: Can you add [​blank weapon] to this?
 I don't have many plans to add new weapons but you can still suggest some in my [discord server's](https://discord.gg/XZVARKkjwt) #ideas channel.
-
-### Q: I have a question that's not in this FAQ!
-If you have anymore questions, ask about in my [Discord Server](https://discord.gg/XZVARKkjwt) and me and the community will assist.
