@@ -3,6 +3,7 @@
 
 Answers to question you may have about Spellbound Weapons! If you have any questions not listed below, ask about in my [Discord Server](https://discord.gg/XZVARKkjwt) and me and the community will assist.
 
+*** ***
 
 ### Q: Are these items in the Creative Mode item menu?
 Read more about this by clicking [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Commands)
