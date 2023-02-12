@@ -1,3 +1,4 @@
+<- [Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
 
 ## About
 
