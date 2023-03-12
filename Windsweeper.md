@@ -27,7 +27,7 @@ Grindstone Repair Item: Diamond Sword
 ## Obtaining
 
 This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Windsweeper** is crafted by dropping the following items on top of a crafting table block:
-- 1 Iron Sword
+- 1 Diamond Sword
 - 1 Emerald Block
 - 64 Sand
 - 64 Feathers
