@@ -3,14 +3,13 @@
 
 ## About
 
-The **Magmus Charger** is a fiery bow that can charge a super heated arrow that explodes on impact. 
+The **Magmus Charger** is a fiery bow that can charge a super heated arrow that explodes on impact. If you charge the bow a bit longer, the impact of the arrow will be even stronger.
 
-This bow has two charge states, its first state takes 0.45 seconds to charge, and explodes with some fire, and its final state takes 0.9 seconds to charge, this state being stronger and creates a much bigger explosion but takes some time to initiate.
+**Charge State 1:** The arrow is heavier than a vanilla arrow. Can be blocked with a shield.
 
-Arrows from the first charge state can be blocked with a shield but final state arrows cannot be blocked with a shield.
+**Charge State 2:** The arrow is super-heated and much heavier than a vanilla arrow. When it lands, it will ignite, and after a little less than second, explode with high damage and flames. Cannot be blocked with a shield
 
-Arrows fired from this weapon can glide and bounce on lava. If aimed directly below yourself, a special firework sound effect is played and you are sent flying upward.
-
+Arrows fired from this weapon can glide and bounce on lava. If aimed directly below yourself, a special firework sound effect is played and you are sent flying upward (not recommended for use).
 
 ```
 Type: Bow
