@@ -9,7 +9,7 @@ The Blowgun arrow can be blocked by a shield
 
 ```
 Type: Bow
-Arrow Damage: 2
+Arrow Damage: 3
 Max Arrow Distance: 48 blocks
 Durability: 128
 Technical Durability: 385
