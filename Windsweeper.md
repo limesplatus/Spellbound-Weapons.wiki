@@ -3,11 +3,11 @@
 
 ## About
 
-The Windsweeper is a melee sword that slows down mobs you hit for a short time with sandy wind that deals a bit of damage.
+The Windsweeper is a melee sword that slows down mobs you hit for a short time with sandy wind and levitate over mobs.
 
 This weapon will not react well to being merged with netherite. Read more by about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
 
-**Long Range Wind:** Press sneak to release gushes of wind from a distance. Using the wind from a distance will still use your Windsweeper's durability. 
+**Long Range Wind:** Press sneak to release gushes of wind from a distance that slow mobs and deal 2 damage. Using the wind from a distance will still use your Windsweeper's durability. 
 Windsweeper wind can be blocked with a shield without using up shield durability.
 
 **Levitate:** Face straight down and sneak to levitate with the wind. Levitating uses up more durability than just releasing wind.
