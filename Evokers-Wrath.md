@@ -4,9 +4,11 @@
 
 ## About
 
-The **Evokers Wrath** is a scythe that allows you to summon evoker fangs all around a mob or in a line. The lines of fangs will glide over the terrain it encounters up to area 3 blocks high.
+The **Evokers Wrath** is a scythe that allows you to summon evoker fangs all around a mob or in a line. The lines of fangs will glide over the terrain it encounters up to an area of 3 blocks high.
 
-Performing a critical hit on a mob will surround them in fangs.
+**Critical Hits:** Performing a critical hit on a mob will surround them in fangs.
+
+**Fang Line:** Press sneak to summon a line of evokers fangs in front of you
 
 ```
 Type: Sword
