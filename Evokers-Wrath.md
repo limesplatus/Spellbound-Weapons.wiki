@@ -12,7 +12,7 @@ The **Evokers Wrath** is a scythe that allows you to summon evoker fangs all aro
 
 ```
 Type: Sword
-Damage: 8
+Damage: 7.5
 Fang Line Distance: 11 Blocks
 Swing Speed: 0.9
 Durability: 250
