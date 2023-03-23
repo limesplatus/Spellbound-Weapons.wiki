@@ -2,12 +2,13 @@
 
 ## About
 
-The **Golden Sea Blade** is a fast swinging sword flourishing with water that can be manipulated to push mobs, dash underwater and perform a very small jump.
+The **Golden Sea Blade** is a fast swinging sword flourishing with water that can be used to push mobs, dash underwater and perform a very small jump.
 
-Release a pushing wave of water by pressing sneak when the sword is charged. If used in water, you'll perform a water dash.
+**Wave:** Press sneak whilst on land to release a wave that pushes away mobs. Cannot be blocked with a shield.
 
-Facing straight down whilst releasing a wave gives you a small jump.
+**Water Dash:** Press sneak to perform a dash within the water. Gives you a bit of water breathing.
 
+**Gush Jump:** Face straight down and press sneak whilst out of water to release a gush of water below you.
 
 ```
 Type: Sword
