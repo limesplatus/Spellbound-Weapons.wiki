@@ -1,15 +1,13 @@
 
 ## About
 
-The **Crucible** is a heavy sword that radiates a bright, heated energy and can harvest the energy of mobs and convert into a shockwave of energy.
-
-Release **Crucible** energy by pressing sneak when you have harvested at least 500 energy on your energy meter.
-
-Your **Crucible** passively loses 4 energy every second. **Crucible** energy meter caps at 540, so it may deplete if you don't hit any mobs within 10 seconds of a full charge.
-
-**Crucible** shockwave cannot be blocked by a shield.
+The **Crucible** is a heavy sword that radiates a bright, heated energy and can harvest the energy of mobs and convert it into a shockwave of energy.
 
 This weapon will not react well to being merged with netherite. Read more by about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
+
+**Energy:** Attack mobs to collect energy. Overtime you will passively lose 4 energy per second, and attacking with a different weapon will drain all your energy. Energy caps at 540 energy
+
+**Shockwave:** When at 500 energy, press sneak to release a shockwave of energy. This shockwave can pass through multiple mobs and walls, dealing high damage and temporarily stunning mobs. The shockwave cannot be blocked with a shield.
 
 
 ```
