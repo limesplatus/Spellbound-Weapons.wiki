@@ -13,8 +13,6 @@ Arrows fired from this weapon can glide and bounce on lava. If aimed directly be
 
 ```
 Type: Bow
-First State Arrow Damage: 12
-Final State Arrow Damage: 20
 Durability: 385
 Grindstone Repair Item: Bow
 ```
