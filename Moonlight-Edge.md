@@ -3,11 +3,14 @@
 
 ## About
 
-The **Moonlight Edge** is shimmering sword, that turns your attacks into beams of light that can go through multiple mobs. These beams are released whenever you hit a foe or at will by pressing sneak to release heavier beams from a distance.
+The Moonlight Edge is shimmering sword, that turns your attacks into beams of light that passes through multiple mobs.
 
-Moonlight Edge beams can be blocked with a shield
+This weapon will not react well to being merged with netherite. Read more about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
 
-This weapon will not react well to being merged with netherite. Read more by about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
+**Light Beam:** Attack mob to release a small, low damage light beam. Can be blocked with a shield.
+
+**Heavy Light Beam:** After the it finishes charging, press sneak to release a Heavy Light Beam thats faster and deals higher damage than the normal Light Beam. Can be blocked with a shield.
+
 
 
 ```
