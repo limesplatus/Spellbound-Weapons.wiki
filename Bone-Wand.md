@@ -5,9 +5,9 @@
 
 The **Bone Wand** is a support item that on use allows you to place temporary bone blocks anywhere around you. Bone wand can be used in the offhand if wanted.
 
-Holding sneak, standing still and then using it will place a bone wall of six blocks. Keep in mind this will use 7x the durability it normally uses.
+*Bone Wall:** Holding sneak, standing still and then using it will place a bone wall of six blocks. Keep in mind this will use more durability than usual.
 
-Triple clicking sneaking will instantly remove all your current bone blocks. 
+**Remove Bone Blocks:** Triple clicking sneaking will instantly remove all your current bone blocks. 
 
 ```
 Type: Wand
