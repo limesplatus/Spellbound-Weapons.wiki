@@ -41,8 +41,8 @@ More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellb
 The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
 - Lure 2-3: Decreases weapon cooldown by 0.4 seconds per level.
-- Luck of the Sea 2: Speeds up Ice Block movement from 0.5 -> 0.7 blocks per second
-- Luck of the Sea 3: Increases freeze time from 0.75 -> 1 full second and speeds up Ice Block movement from 0.5 -> 0.9 blocks per second
+- Luck of the Sea 2: Speeds up Ice Block movement from 10 -> 14 blocks per second
+- Luck of the Sea 3: Increases freeze time from 0.75 -> 1 full second and speeds up Ice Block movement from 10 -> 18 blocks per second
 
 *** ***
 
