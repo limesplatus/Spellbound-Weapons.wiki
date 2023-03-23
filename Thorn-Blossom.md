@@ -1,7 +1,7 @@
 
 ## About
 
-The **Thorn Blossom** is a lush sword that allows you to quickly move around with a grapple like vine. When landing, the vine will release a bunch of thorns.
+The Thorn Blossom is a lush sword that allows you to quickly move around with a grapple like vine. When landing, the vine will release a bunch of thorns.
 
 If you grapple but hit a block or mob on the way grappling, you will take damage. Gravity is still in effect whilst grappling.
 
