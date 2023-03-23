@@ -7,7 +7,7 @@
 
 The Mega Hammer is a melee axe weapon that has a slow swing speed but deals huge knockback.
 
-**Critical Hits:** When critical hitting mobs on a full swing, the mob will be buried into the ground for a short time.
+**Bury:** When critical hitting mobs on a full swing, the mob will be buried into the ground for a short time.
 
 ```
 Type: Axe 
