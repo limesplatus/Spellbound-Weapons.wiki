@@ -5,7 +5,7 @@ The Thorn Blossom is a lush sword that allows you to quickly move around with a 
 
 If you grapple but hit a block or mob on the way grappling, you will take damage. Gravity is still in effect whilst grappling.
 
-**Thorn Grapple:** Press sneak to release a vine you can grapple on to block with. When landing, you'll release a bunch of thorns.
+**Thorn Grapple:** Press sneak to release a vine you can grapple on to blocks with. When landing, you'll release a bunch of thorns.
 
 **Thorn Flurry:** Face straight down and press sneak to release thorns directly around you without grappling blocks
 
