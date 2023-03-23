@@ -3,7 +3,7 @@
 
 The **Crucible** is a heavy sword that radiates a bright, heated energy and can harvest the energy of mobs and convert it into a shockwave of energy.
 
-This weapon will not react well to being merged with netherite. Read more by about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
+This weapon will not react well to being merged with netherite. Read more about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
 
 **Energy:** Attack mobs to collect energy. Overtime you will passively lose 4 energy per second, and attacking with a different weapon will drain all your energy. Energy caps at 540 energy
 
