@@ -36,6 +36,8 @@ The list below displays the enchantments that can be paired with this weapon to 
 
 You can drop the **Dagger** in a cauldron with a gold ingot, diamond, or iron ingot to change its texture variant. These texture changes are purely visual and will not change the damage or effects of the Dagger.
 
+![image](https://cdn.discordapp.com/attachments/748244223903400028/1088839163022946405/image.png)
+
 *** ***
 
 ![image](https://cdn.discordapp.com/attachments/748244223903400028/1070125228694450226/15981549_l.png)
