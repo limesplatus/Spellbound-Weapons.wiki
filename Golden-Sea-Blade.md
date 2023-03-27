@@ -6,7 +6,7 @@ The **Golden Sea Blade** is a fast swinging sword flourishing with water that ca
 
 **Wave:** Press sneak whilst on land to release a wave that pushes away mobs. Cannot be blocked with a shield.
 
-**Water Dash:** Press sneak to perform a dash within the water. Gives you a bit of water breathing.
+**Water Dash:** Press sneak to perform a dash within the water. Gives you a bit of water breathing. You can use the momentum of the dash to leap out of the water.
 
 **Gush Jump:** Face straight down and press sneak whilst out of water to release a gush of water below you.
 
