@@ -5,7 +5,7 @@ The **Crucible** is a heavy sword that radiates a bright, heated energy and can 
 
 This weapon will not react well to being merged with netherite. Read more about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
 
-**Energy:** Attack mobs to collect energy. Overtime you will passively lose 4 energy per second, and attacking with a different weapon will drain all your energy. Energy caps at 540 energy. You can switch items for a 5 second period after holding Crucible and still maintain your same energy. You'll still passively lose 4 energy per second, and if you wait too long or attack with another weapon, all your energy will deplete.
+**Energy:** Attack mobs to collect energy. Overtime you will passively lose 4 energy per second, and attacking with a different weapon will drain all your energy. Energy caps at 540 energy. You can switch items for a 5 second period and still maintain your energy. You'll still passively lose energy, and if you wait too long or use another weapon, all your energy will deplete.
 
 **Shockwave:** When at 500 energy, press sneak to release a shockwave of energy. This shockwave can pass through multiple mobs and walls, dealing high damage and temporarily stunning mobs. The shockwave cannot be blocked with a shield.
 
