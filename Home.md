@@ -6,7 +6,7 @@ Spellbound Weapons adds 21 new high quality designed weapons to your Minecraft w
 
 On this wiki, you'll be able to find helpful information about the mod regarding the weapons in the mod, how they work, and more to be added soon.
 
-Fabric Mod Version: [Download](https://www.curseforge.com/minecraft/mc-mods/spellbound-weapons)
+Mod Version: [Download](https://www.curseforge.com/minecraft/mc-mods/spellbound-weapons)
 
 Datapack Version: [Download](https://www.planetminecraft.com/data-pack/spellbound-weapons-minecraft-items-expansion/)
 
