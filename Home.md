@@ -16,7 +16,7 @@ _This wiki is currently a work in progress, more is to be added soon!_
 **Main**
 - [Installation](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Installation)
 - [FAQ](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/FAQ)
-- [License](https://github.com/SpluoSplatus/Ultris/wiki/License)
+- [License](https://github.com/SpluoSplatus/Vanilla-Refresh/wiki/License)
 - [Translating](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Translating)
 - [Get Help](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Support)
 
