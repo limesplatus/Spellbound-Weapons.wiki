@@ -2,7 +2,7 @@
 
 Not everyone reads just English and its known in the development of my mods, which is why they offer translations of text in other languages. These translations are made by community members who are on my Discord Server who are fluent in another language and willing to contribute.
 
-The way translations work is via a language text file named after the language and location (Example, the one for English is called "en_us.json" for English United States). This file contains a bunch of text strings from one of my mods which can be translated into different languages. Depending on the client's selected language, the mods text will then be translated into all of the text in the lang text file.
+The way translations work is via a language text file named after the language and location (Example, the one for English United States is "en_us.json"). This file contains a bunch of text strings from one of my mods which can be translated into different languages. Depending on the client's selected language, the mods text will then be translated into all of the text in the lang text file.
 
 # How to Translate
 
