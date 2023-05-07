@@ -7,7 +7,7 @@ Not everyone reads just English and its known in the development of my mods, whi
 
 The way translations work is via a text file named "lang.json". This file contains a bunch of text strings from one of my mods which can be translated into different languages. Depending on the client's selected language, the mods text will then be translated into all of the text in the lang text file.
 
-1. **Translators should join my Discord Server as there you'll be finding the language files for my projects. You'll also be able to receive help from LimeSplatus (me) if you need it. [Click here to join](https://discord.gg/SyEGYGr5BF).
+1. Join my Discord Server as there you'll find the language files for my projects. You'll also be able to receive help from LimeSplatus (me) if you need it. [Click here to join](https://discord.gg/SyEGYGr5BF).
 2. Create a text document in any text editing software
 3. Into this text document, copy and paste in the language file for one of my mods. You can find these in the pinned messages of the #translators channel on my Discord.
 4. Original text is on the left of each line, the translated version of that text that you are writing is on the right of each line _( "original text": "text translated into new language)_
