@@ -14,4 +14,4 @@ The way translations work is via a language text file named after the language a
 4. Original text is on the left of each line, the translated version of that text that you are writing is on the right of each line _( "original text": "translated text)_
 5. Once you have finished translating each line, send your language file in the #translators channel
 
-**Important:** Make sure your translations do not remove or replace any \n's or spaces! It's important these two things are kept in the translation as they space out text and create link breaks in text that appears in chat.
+**Important:** Make sure your translations do not remove or replace any \n's or spaces! It's important these two things are kept in the translation as they space out text and create line breaks in text that appears in chat.
