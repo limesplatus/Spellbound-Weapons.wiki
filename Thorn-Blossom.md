@@ -17,7 +17,7 @@ Thorn Damage: 5
 Swing Speed: 1.6
 Grapple Vine Range: 5 blocks
 Durability: 250
-Repair Item: Iron Sword
+Grindstone Repair Item: Iron Sword
 ```
 
 ![image](https://user-images.githubusercontent.com/67127955/216499975-781272a7-0f0c-408f-ab7c-b5a7c0bc142e.png)
