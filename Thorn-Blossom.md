@@ -1,4 +1,7 @@
 
+
+<- [Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
+
 ## About
 
 The Thorn Blossom is a lush sword that allows you to quickly move around with a grapple like vine. When landing, the vine will release a bunch of thorns.
