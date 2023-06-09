@@ -7,13 +7,14 @@ The Witherblade is a heavy swinging sword that deals damage overtime to mobs you
 
 This weapon will not react well to being merged with netherite. Read more by about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
 
-**Soul Heal:** Heal your health by standing still and holding sneak for about 1 second after collecting 250 soul energy.
+**Soul Heal:** Heal your health by standing still and holding sneak for about 1 second after collecting 500 soul energy.
 
 
 ```
 Type: Sword
 Damage: 8
 Withering Damage: 3
+Energy Gained Per Full Hit: 80
 Heal Amount: 3 hearts (6HP)
 Swing Speed: 0.9
 Durability: 1562
