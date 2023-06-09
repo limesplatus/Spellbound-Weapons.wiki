@@ -23,7 +23,18 @@ Grindstone Repair Item: Iron Sword
 
 ## Obtaining
 
-**Blazeblades** can spawn as chance loot in Nether Fortress chests but they can also be dropped by Blazes as a 1/25 or 4% chance. Killing blazes with looting increases the chance of it by +1.33% per level of looting.
+
+## Obtaining
+
+Part of Blazeblade, a Nether Fortress Core is found in Nether Fortress chests as 75% chance.
+
+Once you have obtained the Nether Fortress Core, Blazeblade is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. Blazeblade is crafted by dropping the following items on top of a crafting table block:
+
+- 1 Nether Fortress Core
+- 1 Iron Sword
+- 1 Blaze Powder
+
+More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting).
 
 ## Enchantment Enhancers
 
