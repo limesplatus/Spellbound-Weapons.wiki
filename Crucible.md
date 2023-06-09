@@ -14,6 +14,7 @@ This weapon will not react well to being merged with netherite. Read more about 
 Type: Sword
 Damage: 8.5
 Energy Shockwave Damage: 10
+Energy Gained Per Full Hit: 80
 Swing Speed: 0.8
 Stun Time: 2.5 seconds
 Energy Shockwave Speed: 12 blocks per second
