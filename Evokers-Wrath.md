@@ -24,7 +24,7 @@ Grindstone Repair Item: Iron Sword
 
 ## Obtaining
 
-**Evokers Wrath** are dropped by Evokers as a 1/2 or 50% chance. They can be found in Woodland Mansion chests as a 1/6 chance.
+**Evokers Wrath** are dropped by Evokers as a 100% chance drop
 
 ## Enchantment Enhancers
 
