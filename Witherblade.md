@@ -26,7 +26,16 @@ Grindstone Repair Item: Diamond Sword
 
 ## Obtaining
 
-**Witherblades** can spawn as chance loot in Nether Fortress chests but they can also be dropped by Wither Skeletons that 1/20 times hold a mildly broken version.
+
+Part of Witherblade, a Nether Fortress Core is found in Nether Fortress chests as 75% chance.
+
+Once you have obtained the Nether Fortress Core, Witherblade is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. Witherblade is crafted by dropping the following items on top of a crafting table block:
+
+- 1 Nether Fortress Core
+- 1 Diamond Sword
+- 1 Soul Sand
+
+More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting).
 
 ## Enchantment Enhancers
 
