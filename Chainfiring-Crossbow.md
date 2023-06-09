@@ -21,7 +21,7 @@ Grindstone Repair Item: Crossbow
 
 ## Obtaining
 
-This weapon can be obtained from pillagers who have a 15% chance of holding a chainfiring crossbow at low durability. You can also find it in pillager outpost chests as a 50% chance fully repaired.
+This weapon can be obtained from pillagers who have a 15% chance of holding a chainfiring crossbow at low durability. You can also find it in pillager outpost chests as a 100% chance fully repaired.
 
 
 
