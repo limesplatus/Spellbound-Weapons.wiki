@@ -12,7 +12,7 @@ This weapon will not react well to being merged with netherite. Read more by abo
 
 ```
 Type: Sword
-Damage: 8
+Damage: 7.5
 Withering Damage: 3
 Energy Gained Per Full Hit: 80
 Heal Amount: 3 hearts (6HP)
