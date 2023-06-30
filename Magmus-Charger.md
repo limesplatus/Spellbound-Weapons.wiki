@@ -37,7 +37,7 @@ More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellb
 
 ## Enchantment Enhancers
 
-This weapon does not have enhancers, however it can utilize all Crossbow enchantments, Unbreaking and Mending enchantments.
+This weapon does not have enhancers, however it can utilize all Bow enchantments, Unbreaking and Mending enchantments.
 
 ***
 
