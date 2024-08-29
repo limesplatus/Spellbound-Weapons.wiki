@@ -12,10 +12,9 @@ This weapon's electricity cannot be blocked with a shield
 ```
 Type: Wand
 Damage: 7
-Range: 25 blocks
-Speed: 200 blocks per second
-Durability: 128
-Technical Durability: 64
+Range: 18 blocks
+Charge Time: 2.5 seconds
+Durability: 250
 Grindstone Repair Item: Fishing Rod
 ```
 
@@ -24,7 +23,7 @@ Grindstone Repair Item: Fishing Rod
 ## Obtaining
 
 
-This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Electric Staff** is crafted by dropping the following items on top of a crafting table block:
+This weapon is obtained by drop crafting it. **Electric Staff** is crafted by dropping the following items on top of a crafting table block:
 
 - [1 Empty Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Nether-Staffs)
 - 1 Glowstone
