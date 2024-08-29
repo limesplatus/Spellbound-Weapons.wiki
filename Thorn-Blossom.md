@@ -27,14 +27,17 @@ Grindstone Repair Item: Iron Sword
 
 ## Obtaining
 
-This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Thorn Blossom** is crafted by dropping the following items on top of a crafting table block:
-- 1 Iron Sword
-- 1 Spore Blossom
-- 64 Copper Ingots
-- 64 Wheat
+This weapon is obtained by crafting it. It can be crafted with diamonds to upgrade it into a base diamond sword. See recipe in image below
 
-More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting).
+![image](https://github.com/user-attachments/assets/485c40f5-7c48-4cda-baac-aa93f8bad327)
 
+![image](https://github.com/user-attachments/assets/dd8ba03d-a052-4c2d-8aef-86ac86812033)
+
+## Variants
+
+Thorn Blossom can be crafted with diamonds to increase their attack damage, swing speed, and decrease cooldown time.
+
+You can also drop it in a water filled cauldron with a cherry sapling to make it into a cherry variant. This visually changes its textures and attack particles to be cherry blossom themed.
 
 ## Enchantment Enhancers
 
