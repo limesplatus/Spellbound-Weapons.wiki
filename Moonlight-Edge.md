@@ -32,8 +32,7 @@ Repair Item: Diamond Sword
 
 This weapon is obtained by crafting it. See recipe in image below
 
-![image](https://github.com/user-attachments/assets/4ff97fe8-259e-45f8-a708-bb873d97124e)
-
+![image](https://github.com/user-attachments/assets/3cb518aa-a5d8-4caa-bc7c-5aa2b901b813)
 
 ## Enchantment Enhancers
 
