@@ -27,7 +27,7 @@ Grindstone Repair Item: Iron Axe
 
 Trial chamber vaults have a 1/9 chance of giving a Mega Hammer. Ominous vaults have a 1/3 chance of giving one and will give it enchanted.
 
-Mega Hammers spawn as a guaranteed spawn in village weaponsmith chests and armorsmith chests. 
+Mega Hammers spawn as a guaranteed spawn in village weaponsmith chests.
 
 They can also be found in dungeon/monster room chests as a 1/2 chance.
 
