@@ -3,9 +3,9 @@
 
 ## About
 
-The **Blowgun** is a ranged weapon that shoots arrows quickly but breaks quickly. Unlike bows, when an arrow shot from a blowgun hits a mob, 90% of the time it'll drop the arrow back as an item.
+The **Blowgun** is a ranged weapon that shoots arrows quickly but breaks quickly. Unlike bows, when an arrow shot from a blowgun hits a mob, it'll always drop the arrow back as an item.
 
-The Blowgun arrow can be blocked by a shield
+The Blowgun arrow/dart can be blocked by a shield
 
 ```
 Type: Bow
@@ -20,12 +20,10 @@ Grindstone Repair Item: Bow
 
 ## Obtaining
 
-This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Blowgun** is crafted by dropping the following items on top of a crafting table block:
-- 1 Bamboo
-- 1 Cobblestone
-- 1 Bone
+This weapon is obtained by crafting it. See recipe in image below
 
-More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting).
+![image](https://github.com/user-attachments/assets/e26f9e92-34c1-4f35-9662-3dc1d370c1c5)
+
 
 
 ## Enchantment Enhancers
