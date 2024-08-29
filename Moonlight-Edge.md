@@ -29,13 +29,10 @@ Repair Item: Diamond Sword
 
 ## Obtaining
 
-This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Moonlight Edge** is crafted by dropping the following items on top of a crafting table block:
-- 1 Diamond Sword
-- 1 Amethyst Shard
-- 1 Golden Apple
-- 1 Ender Pearl 
 
-More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting).
+This weapon is obtained by crafting it. See recipe in image below
+
+![image](https://github.com/user-attachments/assets/4ff97fe8-259e-45f8-a708-bb873d97124e)
 
 
 ## Enchantment Enhancers
