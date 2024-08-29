@@ -1,7 +1,7 @@
 ### Crafting
 Most weapons are crafted via crafting table. You can see their recipes once you unlocked them or view them here on their wiki pages.
 
-![image](https://github.com/user-attachments/assets/d8745631-b182-49a0-82a0-257142f1118e)
+![image](https://github.com/user-attachments/assets/bc01b2a1-116c-4b6a-a80b-9facc7cafaac)
 
 
 ### Drop Crafting
