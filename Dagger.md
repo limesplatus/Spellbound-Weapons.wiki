@@ -33,7 +33,7 @@ The list below displays the enchantments that can be paired with this weapon to 
 
 - Silk Touch: Gives you a Jump Boost when hitting foes
 - Fortune 3: Increases hit Speed Boost from level 1 -> level 2
-- Efficiency 2-5: Increases damage
+- Efficiency 1-5: Increases damage by +0.5 per level
 
 ![image](https://cdn.discordapp.com/attachments/748244223903400028/1088839163022946405/image.png)
 
