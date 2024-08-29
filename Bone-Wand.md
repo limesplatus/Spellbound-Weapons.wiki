@@ -12,8 +12,8 @@ The **Bone Wand** is a support item that on use allows you to place temporary bo
 ```
 Type: Wand
 Bone Block Duration: 3 seconds
-Durability: 192
-Technical Durability: 64
+Durability: 750
+Technical Durability: 250
 Grindstone Repair Item: Fishing Rod
 ```
 
