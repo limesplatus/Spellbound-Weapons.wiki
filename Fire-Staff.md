@@ -23,7 +23,7 @@ Grindstone Repair Item: Fishing Rod
 ## Obtaining
 
 
-This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Fire Staff** is crafted by dropping the following items on top of a crafting table block:
+This weapon is obtained by drop crafting it, steps for it shown in its item lore. **Fire Staff** is crafted by dropping the following items on top of a crafting table block:
 
 - [1 Empty Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Nether-Staffs)
 - 1 Fire Charge
@@ -38,7 +38,7 @@ More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellb
 
 The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
-- Lure 2-3: Decreases weapon cooldown by 0.4 seconds per level.
+- Lure 1-3: Decreases weapon cooldown by 0.166 seconds per level.
 - Luck of the Sea 3: Speeds up smoking fireball from 20 -> 30 blocks per second.
 
 *** ***
