@@ -22,7 +22,7 @@ Grindstone Repair Item: Bow
 
 This weapon is obtained by crafting it. See recipe in image below
 
-![image](https://github.com/user-attachments/assets/e26f9e92-34c1-4f35-9662-3dc1d370c1c5)
+![image](https://github.com/user-attachments/assets/820af1fb-170c-460d-a76a-cc4ebf3bab61)
 
 
 
