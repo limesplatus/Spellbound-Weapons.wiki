@@ -23,7 +23,7 @@ Grindstone Repair Item: Fishing Rod
 ## Obtaining
 
 
-This weapon is obtained by drop crafting it. **Electric Staff** is crafted by dropping the following items on top of a crafting table block:
+This weapon is obtained by drop crafting it. Craft it by dropping the following items on top of a crafting table block:
 
 - [1 Empty Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Nether-Staffs)
 - 1 Glowstone
