@@ -13,8 +13,8 @@ Smoking Fireball projectiles from this staff can be blocked by a shield
 Type: Wand
 Damage: 7
 Smoking Fireball Speed: 20 blocks per second
-Durability: 128
-Technical Durability: 64
+Charge Time: 2.5 seconds
+Durability: 250
 Grindstone Repair Item: Fishing Rod
 ```
 
