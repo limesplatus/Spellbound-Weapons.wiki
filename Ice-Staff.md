@@ -14,8 +14,8 @@ Type: Wand
 Damage: 3
 Freeze Time: 0.75 seconds
 Ice Block Speed: 10 blocks per second
-Durability: 128
-Technical Durability: 64
+Charge Time: 2.5 seconds
+Durability: 250
 Grindstone Repair Item: Fishing Rod
 ```
 
@@ -25,7 +25,7 @@ Grindstone Repair Item: Fishing Rod
 ## Obtaining
 
 
-This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Ice Staff** is crafted by dropping the following items on top of a crafting table block:
+This weapon is obtained by drop crafting it. Craft it by dropping the following items on top of a crafting table block:
 
 - [1 Empty Staff](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Nether-Staffs)
 - 1 Packed Ice
