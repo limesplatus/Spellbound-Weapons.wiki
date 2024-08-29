@@ -2,13 +2,13 @@ Welcome to the Spellbound Weapons wiki!
 
 ![image](https://cdn.discordapp.com/attachments/748244223903400028/1058566016399061052/81DAD5F4-5598-4C69-A08F-EB749457EFE2.png)
 
-Spellbound Weapons adds 21 new high quality designed weapons to your Minecraft world, each aimed to give players a new way of combatting mobs over the generic vanilla way of just upgrading your weapon across ore tiers. Some can be found in loot chests, some can be dropped by mobs. Each one has its own rarities, special quirks, and uses for their own situations
+Spellbound Weapons adds 20 new high quality weapons to your Minecraft world, each aimed to give players a new way of combatting mobs over the vanilla's way through ore tiers. Each one has their own rarities, special quirks, and uses for their own situations to fit your playstyle.
 
 On this wiki, you'll be able to find helpful information about the mod regarding the weapons in the mod, how they work, and more to be added soon.
 
-Mod Version: [Download](https://www.curseforge.com/minecraft/mc-mods/spellbound-weapons)
+Modrinth Page: [Download](https://modrinth.com/datapack/spellbound-weapons)
 
-Datapack Version: [Download](https://www.planetminecraft.com/data-pack/spellbound-weapons-minecraft-items-expansion/)
+Curseforge Page: [Download](https://www.planetminecraft.com/data-pack/spellbound-weapons-minecraft-items-expansion/)
 
 # **Pages**
 _This wiki is currently a work in progress, more is to be added soon!_
