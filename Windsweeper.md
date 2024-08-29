@@ -18,7 +18,7 @@ Type: Sword
 Damage: 6.5
 Wind Damage: 2
 Swing Speed: 1.6
-Durability: 1562
+Durability: 1600
 Wind Speed: 8 blocks per second
 Grindstone Repair Item: Diamond Sword
 ```
@@ -29,13 +29,11 @@ Grindstone Repair Item: Diamond Sword
 
 ## Obtaining
 
-This weapon is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Windsweeper** is crafted by dropping the following items on top of a crafting table block:
-- 1 Diamond Sword
-- 1 Emerald Block
-- 64 Sand
-- 64 Feathers
+This weapon is obtained by crafting it. See recipe in image below
 
-More about how weapons are crafted [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Weapon-Crafting).
+![image](https://github.com/user-attachments/assets/2bab4ea7-9d98-4d72-a46a-5599bfdb72cb)
+
+
 
 ## Enchantment Enhancers
 
