@@ -3,11 +3,9 @@
 
 This page will cover the installation of this project. Keep in mind there is a mod version and a datapack version so their installations are different.
 
-Mod version is fabric only, but if you want to play it on forge, you can use the datapack version instead.
 
 
-
-# **Fabric Mod Version**
+# **Mod Version**
 
 This section coves the installation of the mod version. You can download the mod version by clicking [here](https://www.curseforge.com/minecraft/mc-mods/spellbound-weapons).
 
