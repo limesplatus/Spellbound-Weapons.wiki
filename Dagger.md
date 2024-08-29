@@ -8,10 +8,7 @@ The **Dagger** is a melee single-hitter, that swipes fast, but deals low damage.
 ```
 Type: Single-Hitter 
 Damage: 4
- - With Efficiency V: 6.5
 Diamond Variant: 5
- - With Efficiency V: 7.5
-
 Swing Speed: 1.85
 Durability: 175
 Diamond Dagger Durability: 200
