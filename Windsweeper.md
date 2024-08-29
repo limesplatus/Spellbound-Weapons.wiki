@@ -31,7 +31,7 @@ Grindstone Repair Item: Diamond Sword
 
 This weapon is obtained by crafting it. See recipe in image below
 
-![image](https://github.com/user-attachments/assets/2bab4ea7-9d98-4d72-a46a-5599bfdb72cb)
+![image](https://github.com/user-attachments/assets/9219732c-ac38-4f80-a079-e92469aa1c51)
 
 
 
