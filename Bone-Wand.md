@@ -23,7 +23,7 @@ Grindstone Repair Item: Fishing Rod
 
 ## Obtaining
 
-Bone Wands are dropped from skeletons exploded by a Charged Creeper. They can also be found in dungeon/monster room chests as a 1/3 chance and when found they'll be enchanted.
+Bone Wands have a 1/6 chance of generating in ancient city chests
 
 
 ## Enchantment Enhancers
