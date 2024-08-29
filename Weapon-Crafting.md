@@ -1,8 +1,7 @@
 ### Crafting
 Most weapons are crafted via crafting table. You can see their recipes once you unlocked them or view them here on their wiki pages.
 
-![image](https://github.com/user-attachments/assets/bc01b2a1-116c-4b6a-a80b-9facc7cafaac)
-
+![image](https://github.com/user-attachments/assets/6d8a058e-56c9-4a62-aaa6-25f34d719585)
 
 ### Drop Crafting
 Some items that require a core/restoration aren’t crafted directly in the crafting table UI. Instead of crafting inside the crafting table and placing your items on the grid, you’ll instead be dropping the item on top of the physical crafting table block.
