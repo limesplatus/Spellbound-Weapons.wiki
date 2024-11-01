@@ -32,4 +32,4 @@ This weapon is obtained by crafting it. See recipe in image below
 
 The list below displays the enchantments that can be paired with this weapon to enhance its abilities. All weapons can utilize Unbreaking and Mending enchantments.
 
-- Flame: Makes the arrow explode with a firework
+- Flame: Blowgun shots will light mobs on fire
