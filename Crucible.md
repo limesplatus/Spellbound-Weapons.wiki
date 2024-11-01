@@ -26,7 +26,7 @@ Repair Item: Diamond Sword
 
 ## Obtaining
 
-The **Crucible** is found in its broken form, Broken Crucible, in Bastion Remnant chest. (1/3 chance in bastion "treasure" chests and 1/7 in bastion "other" chests).
+The **Crucible** is found in its broken form, Broken Crucible, as 1/7 chests in any Bastion Remnant chest.
 
 Once you have obtained the broken form, the filled form is obtained by crafting it, in which you can see its recipe by using `/trigger spellbound_recipes` in chat. **Crucible** is crafted by dropping the following items on top of a crafting table block:
 
