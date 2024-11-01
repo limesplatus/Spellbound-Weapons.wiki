@@ -1,7 +1,7 @@
 
 ## About
 
-The **Crucible** is a heavy, high damage sword that radiates a bright, heated energy. When hitting mobs, it harvests energy, and after harvesting enough can convert it into a shockwave of energy.
+The **Crucible** is a heavy, high damage sword that radiates a bright, heated energy. When hitting mobs, it harvests energy, and after harvesting enough energy can convert it into a powerful shockwave.
 
 This weapon will not react well to being merged with netherite. Read more about that [here](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Burnt-Weapons).
 
