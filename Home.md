@@ -44,7 +44,6 @@ _This wiki is currently a work in progress, more is to be added soon!_
 - [Warped Crossbow](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Warped-Crossbow)
 - [Chainfiring Crossbow](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Chainfiring-Crossbow)
 - [Thorn Blossom](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Thorn-Blossom)
-- [Golden Sea Blade](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Golden-Sea-Blade)
 - [Moonlight Edge](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Moonlight-Edge)
 - [Endlight Bow](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Endlight-Bow)
 - [End Excalibur](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/End-Excalibur)
