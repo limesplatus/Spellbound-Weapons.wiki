@@ -10,7 +10,6 @@
 - [Blazeblade](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Blazeblade)
 - [Evokers Wrath](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Evokers-Wrath)
 - [Thorn Blossom](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Thorn-Blossom)
-- [Golden Sea Blade](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Golden-Sea-Blade)
 
 ## Diamond
 - [Windsweeper](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki/Windsweeper)
