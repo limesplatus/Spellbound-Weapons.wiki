@@ -1,5 +1,7 @@
 <- [Home](https://github.com/SpluoSplatus/Spellbound-Weapons/wiki)
 
+*Legacy item. No longer obtainable in survival after 1.21*
+
 ## About
 
 The **Golden Sea Blade** is a fast swinging sword flourishing with water that can be used to push mobs, dash underwater and perform a very small jump.
